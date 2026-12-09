@@ -1,0 +1,6 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Themed-icon version of the ring with leaf: one colour, the system tints it. -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M72,41.4 A22,22 0 1,1 61.5,33.3"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M66.5,38.5 C66.5,31 71,27.5 77.5,27 C77,33.5 73.5,38 66.5,38.5 Z"/>
+</vector>

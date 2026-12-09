@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A plate as a sage ring, open at the top right where a small saffron leaf grows.
+         Brand colours from the app theme; everything inside the 72 dp safe zone. -->
+    <path android:strokeColor="#AFC9A0" android:strokeWidth="5" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M72,41.4 A22,22 0 1,1 61.5,33.3"/>
+    <path android:fillColor="#D9A441" android:pathData="M66.5,38.5 C66.5,31 71,27.5 77.5,27 C77,33.5 73.5,38 66.5,38.5 Z"/>
+    <path android:strokeColor="#121413" android:strokeWidth="1.1" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M68,37 L75.5,29"/>
+</vector>

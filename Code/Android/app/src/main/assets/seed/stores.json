@@ -1,0 +1,42 @@
+[
+ {
+  "id": "aldi_sued",
+  "name": "Aldi Süd",
+  "priceIndex": 1.0
+ },
+ {
+  "id": "aldi_nord",
+  "name": "Aldi Nord",
+  "priceIndex": 1.0
+ },
+ {
+  "id": "lidl",
+  "name": "Lidl",
+  "priceIndex": 1.0
+ },
+ {
+  "id": "penny",
+  "name": "Penny",
+  "priceIndex": 1.02
+ },
+ {
+  "id": "netto",
+  "name": "Netto",
+  "priceIndex": 1.02
+ },
+ {
+  "id": "kaufland",
+  "name": "Kaufland",
+  "priceIndex": 1.04
+ },
+ {
+  "id": "rewe",
+  "name": "REWE",
+  "priceIndex": 1.15
+ },
+ {
+  "id": "edeka",
+  "name": "EDEKA",
+  "priceIndex": 1.17
+ }
+]

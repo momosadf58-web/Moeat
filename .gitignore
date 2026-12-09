@@ -1,0 +1,21 @@
+Analyse/Screens/
+Analyse/auftrag-*.md
+*.apk
+*.keystore
+signing.properties
+*.jks
+
+# Private Notizen und Arbeitsdaten (bleiben lokal, 09.12.2026)
+CLAUDE.md
+CODEX-UEBERGABE.md
+PLAN.md
+PLAN-*.md
+Start.md
+Code/Android/SPEZIFIKATION.md
+Werkzeuge/auftraege/
+Werkzeuge/reviews/
+Werkzeuge/rezeptdaten/*/
+Werkzeuge/build.local.ps1
+graphify-out/
+Werkzeuge/rezeptdaten/
+Analyse/

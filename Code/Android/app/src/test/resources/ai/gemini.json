@@ -1,0 +1,14 @@
+{
+  "candidates": [{
+    "finishReason": "STOP",
+    "content": {
+      "role": "model",
+      "parts": [
+        {"thought": true, "text": "This is an internal thought."},
+        {"text": "{\"isRecipe\":true,\"title\":{\"de\":\"Reis mit Rind\",\"en\":\"Beef rice\",\"ar\":\"أرز باللحم البقري\"},\"servings\":2,\"prepMin\":10,\"cookMin\":15,"},
+        {"text": "\"mealTypes\":[\"dinner\"],\"appliances\":[\"stove\"],\"ingredients\":[{\"name\":{\"de\":\"Reis\",\"en\":\"Rice\",\"ar\":\"أرز\"},\"qty\":150,\"unit\":\"g\",\"animal\":\"none\",\"allergens\":[]},{\"name\":{\"de\":\"Rindfleisch\",\"en\":\"Beef\",\"ar\":\"لحم بقري\"},\"qty\":250,\"unit\":\"g\",\"animal\":\"meat\",\"allergens\":[]}],"},
+        {"text": "\"steps\":{\"de\":[\"Reis kochen.\"],\"en\":[\"Cook the rice.\"],\"ar\":[\"اطبخ الأرز.\"]},\"nutrition\":{\"kcal\":500,\"protein\":36,\"carbs\":49,\"fat\":10},\"porkReplaced\":true,\"nutritionEstimated\":true}"}
+      ]
+    }
+  }]
+}

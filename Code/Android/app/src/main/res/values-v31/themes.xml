@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ shows its own splash screen; give it the same background. -->
+    <style name="Theme.Moeat" parent="Theme.Moeat.Base">
+        <item name="android:windowSplashScreenBackground">@color/launch</item>
+    </style>
+</resources>

@@ -1,0 +1,5 @@
+[
+  {"id": "rewe", "name": "REWE", "priceIndex": 1.15},
+  {"id": "aldi_sued", "name": "Aldi Süd", "priceIndex": 1.0},
+  {"id": "lidl", "name": "Lidl", "priceIndex": 0.95}
+]

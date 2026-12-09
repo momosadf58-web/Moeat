@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Start background before Compose draws: Nacht in dark mode (values-night), light Nacht otherwise (DESIGN.md, Farben). -->
+    <color name="launch">#F4EFE6</color>
+    <!-- App icon background (mipmap-anydpi-v26/ic_launcher.xml), always dark. -->
+    <color name="night">#121413</color>
+    <style name="Theme.Moeat.Base" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/launch</item>
+    </style>
+    <style name="Theme.Moeat" parent="Theme.Moeat.Base" />
+</resources>
